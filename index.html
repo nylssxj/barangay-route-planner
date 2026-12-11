@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangay Route Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Barangay Route Planner</h1>
+            <p>Find the shortest route to your destination.</p>
+        </header>
+
+        <div class="route-card">
+
+            <h2>Find Your Route</h2>
+
+            <!-- Starting Place -->
+            <div class="form-group">
+                <label for="start">Starting Place</label>
+
+                <select id="start">
+                    <option value="">Select Starting Place</option>
+                </select>
+            </div>
+
+            <!-- Destination -->
+            <div class="form-group">
+                <label for="destination">Destination</label>
+
+                <select id="destination">
+                    <option value="">Select Destination</option>
+                </select>
+            </div>
+
+            <!-- Find Route Button -->
+            <button id="findRoute">Find Shortest Route</button>
+
+            <!-- Route Result -->
+            <section id="result" class="result" aria-live="polite">
+                Choose your starting place and destination.
+            </section>
+
+        </div>
+
+        <footer>
+            <p>Barangay Route Planner | Shortest Path using Dijkstra's Algorithm</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
